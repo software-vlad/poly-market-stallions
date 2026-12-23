@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets — never track
+credentials.json
+proton-recovery-phrase.pdf
+*.env
+.env
+secrets*
+*.key
+*.pem
+*.pfx
+
+# Runtime artifacts / generated state
+discovered_wallets.txt
+seen_wallets.txt
+seen_wallets.json
+favorite_wallets.json
+live_trades.json
+all_evaluations.json
+heartbeats.json
+system_logs.json
+traders_analytics.json
+*.log
