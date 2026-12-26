@@ -14,7 +14,6 @@ Tools for finding high-performing Polymarket / Future.News BTC 5-minute traders:
 | `selenium_wallet_scraper.py` | Pure Selenium worker — continuously refreshes 5M market pages, intercepts XHR `/fda/api/v1/market?`, extracts unique wallets. |
 | `evaluator_dashboard.py` | Evaluates candidate wallets across M=4 parallel workers via REST API, filters stallions, hosts SSE dashboard at `http://localhost:6236`. |
 | `test_polymarket_5mcrypto_api.py` | Direct 2-route raw JSON test: undetected-chromedriver, Tab 1 XHR intercept, Tab 2 limit-100 JSON fetch. |
-| `OLDfind_polymarket_5m_stallions.py` | Legacy version of the BTC-only 5M stallions dashboard. |
 
 ---
 
